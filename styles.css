@@ -9,6 +9,9 @@
   --cobalt-deep: #0b2d8a;
   --cobalt-mid: #3f68d6;
   --cobalt-soft: #d7e1fb;
+  --brick: #b91c1c;
+  --brick-bright: #dc2626;
+  --brick-soft: rgba(185, 28, 28, 0.14);
   --navy-dark: #07112e;
   --line: #cfd8f0;
   --mono: "DM Mono", monospace;
@@ -160,8 +163,8 @@ code {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--cobalt);
-  box-shadow: 0 0 0 5px rgba(19, 66, 184, 0.16);
+  background: var(--brick);
+  box-shadow: 0 0 0 5px var(--brick-soft);
 }
 
 h1,
@@ -382,7 +385,7 @@ p {
 
 .tag-spark {
   padding-left: 5px;
-  color: var(--cobalt-mid);
+  color: var(--brick);
 }
 
 .art-cross {
@@ -523,7 +526,7 @@ p {
 }
 
 .note-mark {
-  color: var(--cobalt);
+  color: var(--brick);
   font-size: 15px;
 }
 
@@ -561,7 +564,7 @@ p {
 .metric-card dd {
   order: 1;
   margin: 0;
-  color: var(--cobalt);
+  color: var(--brick);
   font-family: var(--display);
   font-size: 38px;
   font-weight: 800;
@@ -648,9 +651,26 @@ p {
   color: #ffffff;
 }
 
+.project-repo span {
+  color: var(--brick);
+  transition: color 180ms ease;
+}
+
+.project-repo:hover span {
+  color: inherit;
+}
+
 .project-card-dark .project-repo {
   border-color: rgba(255, 255, 255, 0.25);
   color: #ffffff;
+}
+
+.project-card-dark .project-repo span {
+  color: #f87171;
+}
+
+.project-card-dark .project-repo:hover span {
+  color: inherit;
 }
 
 .project-card-dark .project-repo:hover {
@@ -706,12 +726,20 @@ p {
   margin-top: 9px;
 }
 
+.project-points li::marker {
+  color: var(--brick);
+}
+
 .project-points strong {
   color: var(--ink);
 }
 
 .project-card-dark .project-points {
   color: rgba(238, 240, 250, 0.86);
+}
+
+.project-card-dark .project-points li::marker {
+  color: #f87171;
 }
 
 .project-card-dark .project-points strong {
@@ -834,7 +862,7 @@ p {
 .exp-badge {
   padding: 4px 10px;
   border-radius: 999px;
-  background: var(--cobalt);
+  background: var(--brick);
   color: #ffffff;
   font-family: var(--mono);
   font-size: 9.5px;
@@ -867,6 +895,10 @@ p {
 
 .exp-card li + li {
   margin-top: 7px;
+}
+
+.exp-card li::marker {
+  color: var(--brick);
 }
 
 .exp-card strong {
@@ -1018,7 +1050,7 @@ p {
 
 .cert-item {
   padding: 11px 13px;
-  border-left: 3px solid var(--cobalt);
+  border-left: 3px solid var(--brick);
   border-radius: 0 10px 10px 0;
   background: var(--paper);
 }
@@ -1109,7 +1141,7 @@ p {
 }
 
 .email-arrow {
-  color: var(--cobalt);
+  color: var(--brick);
   font-size: 22px;
   font-weight: 400;
 }
@@ -1177,6 +1209,7 @@ p {
 
 .back-to-top span {
   padding-left: 5px;
+  color: var(--brick);
 }
 
 /* Responsive */
